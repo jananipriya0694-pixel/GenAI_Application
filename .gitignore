@@ -1,0 +1,13 @@
+# Environment variables / secrets — never commit real keys
+.env
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS/editor junk
+.DS_Store
+.vscode/
